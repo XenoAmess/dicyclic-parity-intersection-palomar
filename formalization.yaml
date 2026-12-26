@@ -1,0 +1,436 @@
+version: "v0.4"
+project:
+  name: Subgroup Permutability in Generalized Dicyclic Groups and Parity Limits
+  description: >-
+    Formal results on inversion extensions, counting permuting subgroup pairs,
+    parity recurrences and finite integer inequalities for the separation estimates.
+  authors: [Jin Xu]
+  responsible_maintainers: [Jin Xu]
+  license: MIT
+repository:
+  role: substantive-development
+classification:
+  arxiv: [math.GR]
+  msc2020: [20D60, 20D30, 05A30]
+sources:
+  - title: Subgroup Permutability in Generalized Dicyclic Groups and Parity Limits
+    type: article
+    id: 10.5281/zenodo.25646228
+    location: https://doi.org/10.5281/zenodo.25646228
+    relationship: formalizes
+    authors: [Jin Xu]
+    note: Preprint v1. The formalization is partial.
+status:
+  scope: >-
+    Additional formalization for version v1. The Gaussian product identities include the exact comparison of the flag weights and the limiting law of the quotient intersection dimensions.
+    The independent challenge contains statement placeholders.
+    See the claim index for hypotheses, auxiliary results and limitations.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+    - method: agent
+      models: [GPT-6]
+      framework: OpenAI Codex
+      tool_setup: >-
+        OpenAI Codex assisted extensively in mathematical arguments, writing,
+        proof development, code, tests and statement extraction. Lean 4.37.1
+        with Std is used throughout.
+  notes: Jin Xu directed and checked the work and participated in the Lean formalization.
+fidelity:
+  divergences: >-
+    Finite sums and conditional recurrence identities have the hypotheses
+    shown in their respective statements. The analytic passage to the
+    probability limits, classification details and experimental execution
+    history are outside this snapshot's verified scope.
+review:
+  status: agent-reviewed
+  notes: Internal review. No external peer review is claimed.
+alignment:
+  namespace: Dicyclic
+  statements:
+    - source: "Groups / Dicyclic.Inversion.Base.minus"
+      lean: Dicyclic.Inversion.Base.minus
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.inner_sub"
+      lean: Dicyclic.Inversion.inner_sub
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.squareSpan_base"
+      lean: Dicyclic.Inversion.squareSpan_base
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Projection.map_zero"
+      lean: Dicyclic.Inversion.Projection.map_zero
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Projection.map_neg"
+      lean: Dicyclic.Inversion.Projection.map_neg
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Projection.pre_base"
+      lean: Dicyclic.Inversion.Projection.pre_base
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Projection.image_base"
+      lean: Dicyclic.Inversion.Projection.image_base
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Projection.label_eq_iff"
+      lean: Dicyclic.Inversion.Projection.label_eq_iff
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Base.int_mem"
+      lean: Dicyclic.Inversion.Base.int_mem
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Base.coset_eq_iff"
+      lean: Dicyclic.Inversion.Base.coset_eq_iff
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Base.join"
+      lean: Dicyclic.Inversion.Base.join
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Base.left_in"
+      lean: Dicyclic.Inversion.Base.left_in
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Base.right_in"
+      lean: Dicyclic.Inversion.Base.right_in
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Base.join_le_iff"
+      lean: Dicyclic.Inversion.Base.join_le_iff
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Base.project_add"
+      lean: Dicyclic.Inversion.Base.project_add
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Base.project_onto"
+      lean: Dicyclic.Inversion.Base.project_onto
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Projection.extLabel_injective"
+      lean: Dicyclic.Inversion.Projection.extLabel_injective
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Projection.extLabel_permutes_iff"
+      lean: Dicyclic.Inversion.Projection.extLabel_permutes_iff
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Lattice.up"
+      lean: Dicyclic.Inversion.Lattice.up
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Lattice.Presentation.related_range"
+      lean: Dicyclic.Inversion.Lattice.Presentation.related_range
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Lattice.Presentation.down"
+      lean: Dicyclic.Inversion.Lattice.Presentation.down
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Lattice.inner_cyclic_iff"
+      lean: Dicyclic.Inversion.Lattice.inner_cyclic_iff
+      module: Solution
+      status: proved
+    - source: "Flags / Dicyclic.Flags.move_base"
+      lean: Dicyclic.Flags.move_base
+      module: Solution
+      status: proved
+    - source: "Flags / Dicyclic.Flags.move_dbl"
+      lean: Dicyclic.Flags.move_dbl
+      module: Solution
+      status: proved
+    - source: "Flags / Dicyclic.Flags.move_soc"
+      lean: Dicyclic.Flags.move_soc
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.prune"
+      lean: Dicyclic.Types.prune
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.masks_cover"
+      lean: Dicyclic.Types.masks_cover
+      module: Solution
+      status: proved
+    - source: "FlagCount / Dicyclic.Flags.outside"
+      lean: Dicyclic.Flags.outside
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.q_pos"
+      lean: Dicyclic.Tails.q_pos
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.P_pos"
+      lean: Dicyclic.Tails.P_pos
+      module: Solution
+      status: proved
+    - source: "Variation / Dicyclic.Variation.outside"
+      lean: Dicyclic.Variation.outside
+      module: Solution
+      status: proved
+    - source: "GaussianProducts / Dicyclic.GaussianProducts.pascal"
+      lean: Dicyclic.GaussianProducts.pascal
+      module: Solution
+      status: proved
+    - source: "GaussianProducts / Dicyclic.GaussianProducts.newton"
+      lean: Dicyclic.GaussianProducts.newton
+      module: Solution
+      status: proved
+    - source: "GaussianProducts / Dicyclic.GaussianProducts.scaled"
+      lean: Dicyclic.GaussianProducts.scaled
+      module: Solution
+      status: proved
+    - source: "GaussianProducts / Dicyclic.GaussianProducts.product"
+      lean: Dicyclic.GaussianProducts.product
+      module: Solution
+      status: proved
+    - source: "GaussianProducts / Dicyclic.GaussianProducts.positive"
+      lean: Dicyclic.GaussianProducts.positive
+      module: Solution
+      status: proved
+    - source: "GaussianProducts / Dicyclic.GaussianProducts.exponent"
+      lean: Dicyclic.GaussianProducts.exponent
+      module: Solution
+      status: proved
+    - source: "GaussianProducts / Dicyclic.GaussianProducts.numerator"
+      lean: Dicyclic.GaussianProducts.numerator
+      module: Solution
+      status: proved
+    - source: "GaussianProducts / Dicyclic.GaussianProducts.intersection"
+      lean: Dicyclic.GaussianProducts.intersection
+      module: Solution
+      status: proved
+    - source: "GaussianProducts / Dicyclic.GaussianProducts.flag"
+      lean: Dicyclic.GaussianProducts.flag
+      module: Solution
+      status: proved
+    - source: "GaussianProducts / Dicyclic.GaussianProducts.inclusion"
+      lean: Dicyclic.GaussianProducts.inclusion
+      module: Solution
+      status: proved
+    - source: "GaussianProducts / Dicyclic.GaussianProducts.superspace"
+      lean: Dicyclic.GaussianProducts.superspace
+      module: Solution
+      status: proved
+    - source: "GaussianProducts / Dicyclic.GaussianProducts.conditional"
+      lean: Dicyclic.GaussianProducts.conditional
+      module: Solution
+      status: proved
+    - source: "IntersectionLimit / Dicyclic.IntersectionLimit.weight"
+      lean: Dicyclic.IntersectionLimit.weight
+      module: Solution
+      status: proved
+    - source: "IntersectionLimit / Dicyclic.IntersectionLimit.Range.indices"
+      lean: Dicyclic.IntersectionLimit.Range.indices
+      module: Solution
+      status: proved
+    - source: "IntersectionLimit / Dicyclic.IntersectionLimit.Range.inter"
+      lean: Dicyclic.IntersectionLimit.Range.inter
+      module: Solution
+      status: proved
+    - source: "IntersectionLimit / Dicyclic.IntersectionLimit.Range.norm"
+      lean: Dicyclic.IntersectionLimit.Range.norm
+      module: Solution
+      status: proved
+    - source: "IntersectionLimit / Dicyclic.IntersectionLimit.Range.bias_close"
+      lean: Dicyclic.IntersectionLimit.Range.bias_close
+      module: Solution
+      status: proved
+    - source: "IntersectionLimit / Dicyclic.IntersectionLimit.pi_shift_bound"
+      lean: Dicyclic.IntersectionLimit.pi_shift_bound
+      module: Solution
+      status: proved
+    - source: "IntersectionLimit / Dicyclic.IntersectionLimit.Range.term_eq"
+      lean: Dicyclic.IntersectionLimit.Range.term_eq
+      module: Solution
+      status: proved
+    - source: "IntersectionLimit / Dicyclic.IntersectionLimit.Range.term_close"
+      lean: Dicyclic.IntersectionLimit.Range.term_close
+      module: Solution
+      status: proved
+    - source: "IntersectionLimit / Dicyclic.IntersectionLimit.Range.test_close"
+      lean: Dicyclic.IntersectionLimit.Range.test_close
+      module: Solution
+      status: proved
+    - source: "IntersectionLimit / Dicyclic.IntersectionLimit.Range.stable"
+      lean: Dicyclic.IntersectionLimit.Range.stable
+      module: Solution
+      status: proved
+    - source: "IntersectionLimit / Dicyclic.IntersectionLimit.summed"
+      lean: Dicyclic.IntersectionLimit.summed
+      module: Solution
+      status: proved
+    - source: "IntersectionLimit / Dicyclic.IntersectionLimit.Range.variation"
+      lean: Dicyclic.IntersectionLimit.Range.variation
+      module: Solution
+      status: proved
+    - source: "IntersectionLimit / Dicyclic.IntersectionLimit.Range.atom_eq"
+      lean: Dicyclic.IntersectionLimit.Range.atom_eq
+      module: Solution
+      status: proved
+    - source: "IntersectionLimit / Dicyclic.IntersectionLimit.Range.exact"
+      lean: Dicyclic.IntersectionLimit.Range.exact
+      module: Solution
+      status: proved
+    - source: "IntersectionLimit / Dicyclic.IntersectionLimit.Range.estimate"
+      lean: Dicyclic.IntersectionLimit.Range.estimate
+      module: Solution
+      status: proved
+    - source: "IntersectionLimit / Dicyclic.IntersectionLimit.canonical"
+      lean: Dicyclic.IntersectionLimit.canonical
+      module: Solution
+      status: proved
+    - source: "IntersectionLimit / Dicyclic.IntersectionLimit.uniform_truncation"
+      lean: Dicyclic.IntersectionLimit.uniform_truncation
+      module: Solution
+      status: proved
+    - source: "IntersectionLimit / Dicyclic.IntersectionLimit.Range.uniform"
+      lean: Dicyclic.IntersectionLimit.Range.uniform
+      module: Solution
+      status: proved
+    - source: "IntersectionLimit / Dicyclic.IntersectionLimit.regular"
+      lean: Dicyclic.IntersectionLimit.regular
+      module: Solution
+      status: proved
+    - source: "IntersectionLimit / Dicyclic.IntersectionLimit.Expanding.match_limit"
+      lean: Dicyclic.IntersectionLimit.Expanding.match_limit
+      module: Solution
+      status: proved
+    - source: "IntersectionLimit / Dicyclic.IntersectionLimit.Expanding.regular"
+      lean: Dicyclic.IntersectionLimit.Expanding.regular
+      module: Solution
+      status: proved
+    - source: "IntersectionLimit / Dicyclic.IntersectionLimit.bounds"
+      lean: Dicyclic.IntersectionLimit.bounds
+      module: Solution
+      status: proved
+    - source: "IntersectionLimit / Dicyclic.IntersectionLimit.power_test"
+      lean: Dicyclic.IntersectionLimit.power_test
+      module: Solution
+      status: proved
+    - source: "IntersectionLimit / Dicyclic.IntersectionLimit.formula"
+      lean: Dicyclic.IntersectionLimit.formula
+      module: Solution
+      status: proved
+    - source: "IntersectionLimit / Dicyclic.IntersectionLimit.R_bounds"
+      lean: Dicyclic.IntersectionLimit.R_bounds
+      module: Solution
+      status: proved
+    - source: "IntersectionLimit / Dicyclic.IntersectionLimit.R_zero"
+      lean: Dicyclic.IntersectionLimit.R_zero
+      module: Solution
+      status: proved
+    - source: "IntersectionLimit / Dicyclic.IntersectionLimit.R_regular"
+      lean: Dicyclic.IntersectionLimit.R_regular
+      module: Solution
+      status: proved
+    - source: "IntersectionLimit / Dicyclic.IntersectionLimit.Expanding.R_limit"
+      lean: Dicyclic.IntersectionLimit.Expanding.R_limit
+      module: Solution
+      status: proved
+    - source: "IntersectionLimit / Dicyclic.IntersectionLimit.Range.R_estimate"
+      lean: Dicyclic.IntersectionLimit.Range.R_estimate
+      module: Solution
+      status: proved
+    - source: "IntersectionLimit / Dicyclic.IntersectionLimit.projected_range"
+      lean: Dicyclic.IntersectionLimit.projected_range
+      module: Solution
+      status: proved
+    - source: "IntersectionLimit / Dicyclic.IntersectionLimit.shift"
+      lean: Dicyclic.IntersectionLimit.shift
+      module: Solution
+      status: proved
+    - source: "IntersectionLimit / Dicyclic.IntersectionLimit.Range.shifted_estimate"
+      lean: Dicyclic.IntersectionLimit.Range.shifted_estimate
+      module: Solution
+      status: proved
+    - source: "IntersectionLimit / Dicyclic.IntersectionLimit.projected_estimate"
+      lean: Dicyclic.IntersectionLimit.projected_estimate
+      module: Solution
+      status: proved
+    - source: "MomentWeights / Dicyclic.MomentWeights.Q_zero"
+      lean: Dicyclic.MomentWeights.Q_zero
+      module: Solution
+      status: proved
+    - source: "MomentWeights / Dicyclic.MomentWeights.Q_pos"
+      lean: Dicyclic.MomentWeights.Q_pos
+      module: Solution
+      status: proved
+    - source: "MomentWeights / Dicyclic.MomentWeights.Q_nn"
+      lean: Dicyclic.MomentWeights.Q_nn
+      module: Solution
+      status: proved
+    - source: "MomentWeights / Dicyclic.MomentWeights.Q_nat"
+      lean: Dicyclic.MomentWeights.Q_nat
+      module: Solution
+      status: proved
+    - source: "MomentWeights / Dicyclic.MomentWeights.Q_clear"
+      lean: Dicyclic.MomentWeights.Q_clear
+      module: Solution
+      status: proved
+    - source: "MomentWeights / Dicyclic.MomentWeights.Q_add"
+      lean: Dicyclic.MomentWeights.Q_add
+      module: Solution
+      status: proved
+    - source: "MomentWeights / Dicyclic.MomentWeights.Q_sub"
+      lean: Dicyclic.MomentWeights.Q_sub
+      module: Solution
+      status: proved
+    - source: "MomentWeights / Dicyclic.MomentWeights.Q_neg"
+      lean: Dicyclic.MomentWeights.Q_neg
+      module: Solution
+      status: proved
+    - source: "MomentWeights / Dicyclic.MomentWeights.Q_pow"
+      lean: Dicyclic.MomentWeights.Q_pow
+      module: Solution
+      status: proved
+    - source: "MomentWeights / Dicyclic.MomentWeights.Q_mono"
+      lean: Dicyclic.MomentWeights.Q_mono
+      module: Solution
+      status: proved
+    - source: "MomentWeights / Dicyclic.MomentWeights.pair_pos"
+      lean: Dicyclic.MomentWeights.pair_pos
+      module: Solution
+      status: proved
+    - source: "MomentWeights / Dicyclic.MomentWeights.pair_nn"
+      lean: Dicyclic.MomentWeights.pair_nn
+      module: Solution
+      status: proved
+    - source: "MomentWeights / Dicyclic.MomentWeights.parity_even"
+      lean: Dicyclic.MomentWeights.parity_even
+      module: Solution
+      status: proved
+    - source: "MomentWeights / Dicyclic.MomentWeights.exponent_exact"
+      lean: Dicyclic.MomentWeights.exponent_exact
+      module: Solution
+      status: proved
+    - source: "FlagScale / Dicyclic.FlagScale.scale_pos"
+      lean: Dicyclic.FlagScale.scale_pos
+      module: Solution
+      status: proved
+    - source: "FlagScale / Dicyclic.FlagScale.weight"
+      lean: Dicyclic.FlagScale.weight
+      module: Solution
+      status: proved
+    - source: "FlagScale / Dicyclic.FlagScale.shifted"
+      lean: Dicyclic.FlagScale.shifted
+      module: Solution
+      status: proved
+    - source: "FlagScale / Dicyclic.FlagScale.gauss_as_Q"
+      lean: Dicyclic.FlagScale.gauss_as_Q
+      module: Solution
+      status: proved
+    - source: "FlagScale / Dicyclic.FlagScale.one_flag"
+      lean: Dicyclic.FlagScale.one_flag
+      module: Solution
+      status: proved
+    - source: "FlagScale / Dicyclic.FlagScale.level"
+      lean: Dicyclic.FlagScale.level
+      module: Solution
+      status: proved
